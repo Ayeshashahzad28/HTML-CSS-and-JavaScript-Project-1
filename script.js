@@ -89,3 +89,10 @@ function editstudent(index) {
     form.setAttribute("data-edit-index", index);
 
 }
+
+function deletestudent(index) {
+    if (confirm("Are you sure you want to delete this student?")) {
+        students.splice(index, 1);
+        updateStudents();
+    }
+}
