@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">StudentMS</div>
+        <div class="header-right">Manage Records Easily</div>
+    </header>
+
+    <section>
+        <h1>Student Management System</h1>
+        <form id="studentForm">
+            <label for="Student Name:">Student Name:</label>
+            <input type="text" placeholder="Enter Name" id="name" required >
+
+            <label for="Roll Number:">Roll Number:</label>
+            <input type="number" placeholder="Enter Roll Number" id="roll" required >
+
+            <label for="Class:">Class:</label>
+            <input type="text" placeholder="Enter class" id="clas" required >
+
+            <label for="Marks:">Marks:</label>
+            <input type="number" placeholder="Enter Marks" id="marks" required >
+
+            <button type="submit" id="button">Add Student</button>
+        
+        </form>
+
+            <div class="container">
+                <h1>All Students Records</h1>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Roll No</th>
+                            <th>Class</th>
+                            <th>Marks</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- student data will present here -->
+                    </tbody>
+                </table>
+                
+            </div>
+        
+     </section>
+
+     <footer>
+        &copy; 2026 Student Management System | All Right Reserved.
+     </footer>
+<!-- javascript -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
