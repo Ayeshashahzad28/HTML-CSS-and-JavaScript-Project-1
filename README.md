@@ -83,7 +83,7 @@ This project demonstrates core frontend development concepts such as:
 
 ## 🌐 Live Demo
 
-👉 https://https://student-management-system-three-lilac.vercel.app
+👉 https://student-management-system-three-lilac.vercel.app
 
 ---
 
